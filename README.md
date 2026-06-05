@@ -45,6 +45,8 @@ Java Backend Developer | Spring Boot | MySQL | Docker
 ## Featured Projects
 
 ### Personal Finance Dashboard
+🔗 Repository: https://github.com/itzfaizan-10/finance-Dashboard
+🔗 Live Demo: https://finance-dashboard-frontend-x7l4.vercel.app
 - Spring Boot + React.js + MySQL
 - JWT Authentication
 - Dockerized Application
@@ -58,5 +60,5 @@ Java Backend Developer | Spring Boot | MySQL | Docker
 - HTML, CSS, JavaScript
 
 ## Connect With Me
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/faizan-qureshi-5045b2252/
 - Email: itzfaizan8193@gmail.com
